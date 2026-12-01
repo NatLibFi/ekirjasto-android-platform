@@ -562,6 +562,6 @@ google_gms_google_services = { id = "com.google.gms.google-services", version = 
 
 google_firebase_crashlytics = { id = "com.google.firebase.crashlytics", version = "3.0.8" }
 
-mannodermaus_android_junit = { id = "de.mannodermaus.android-junit", version = "2.0.1" }
+mannodermaus_android_junit = { id = "de.mannodermaus.android-junit", version = "2.0.2" }
 
 undercouch_download = { id = "de.undercouch.download", version = "5.4.0" }
